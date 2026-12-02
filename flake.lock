@@ -35,11 +35,11 @@
     "gitsigns": {
       "flake": false,
       "locked": {
-        "lastModified": 1796049865,
-        "narHash": "sha256-jnfmrvtxXDeDoyGbFUILEyD4suhCA5MHRXLNhYAQAGs=",
+        "lastModified": 1796221056,
+        "narHash": "sha256-s824aUdhNxNNBwBByAfZruVHNSn82OBguseK3KE5728=",
         "owner": "lewis6991",
         "repo": "gitsigns.nvim",
-        "rev": "8ea60d7e3a4379bc1700231d4e5c8869175a6967",
+        "rev": "68ba77c0a12f4b9527fa74fb6be9a34358a88bf3",
         "type": "github"
       },
       "original": {
@@ -67,11 +67,11 @@
     "indent-blankline": {
       "flake": false,
       "locked": {
-        "lastModified": 1795612331,
-        "narHash": "sha256-w5uOIzYA13Qb5WvfyKVYWOl8WKxY08wyIc+r37U3/cM=",
+        "lastModified": 1796214699,
+        "narHash": "sha256-TPjuyilTIXxqp78flAOq4aVD+e4TUd8dTxvTOthLfUA=",
         "owner": "lukas-reineke",
         "repo": "indent-blankline.nvim",
-        "rev": "fbc6d88222b5f75613cb95a22e89aa2f4e318a81",
+        "rev": "241f445e6b6e71880a5c535d450e36d9e85c9f61",
         "type": "github"
       },
       "original": {
@@ -211,11 +211,11 @@
     "nvim-lspconfig": {
       "flake": false,
       "locked": {
-        "lastModified": 1796122528,
-        "narHash": "sha256-k6Xr/QqGWI0Ibe5vCSzj1Brvhn+g+EDwKuRTr8QT5ug=",
+        "lastModified": 1796161620,
+        "narHash": "sha256-MxuhGxtTScyDnD4lolzkPcVnQu/fZM+/BaKAR4UfmNg=",
         "owner": "neovim",
         "repo": "nvim-lspconfig",
-        "rev": "588dd9e8b239e67d5bbf91eaeb112d6d77c74ace",
+        "rev": "f3734e9e8c25ca94196296d53d3bc861057a1582",
         "type": "github"
       },
       "original": {
