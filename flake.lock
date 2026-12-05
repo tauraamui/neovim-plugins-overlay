@@ -35,11 +35,11 @@
     "gitsigns": {
       "flake": false,
       "locked": {
-        "lastModified": 1796221056,
-        "narHash": "sha256-s824aUdhNxNNBwBByAfZruVHNSn82OBguseK3KE5728=",
+        "lastModified": 1796386890,
+        "narHash": "sha256-rhip0EIhNV4dsq24hEkEV7K45Qorcx6fGjtv1J3SnUg=",
         "owner": "lewis6991",
         "repo": "gitsigns.nvim",
-        "rev": "68ba77c0a12f4b9527fa74fb6be9a34358a88bf3",
+        "rev": "3a807e2df9b8cf65997d49d41842d6229b484eed",
         "type": "github"
       },
       "original": {
@@ -338,11 +338,11 @@
     "smart-splits": {
       "flake": false,
       "locked": {
-        "lastModified": 1795796207,
-        "narHash": "sha256-E+Rww3MQbdjDU9TmT8QpCg5zevR4Hm4Q5mVBgDNjzcI=",
+        "lastModified": 1796400966,
+        "narHash": "sha256-2v/Ws5ebrmWf3gU5Yl+YLBTy+YU4AeiRkULgSvFEFGw=",
         "owner": "mrjones2014",
         "repo": "smart-splits.nvim",
-        "rev": "65dc5bf60b3154c36689778db7678e8c8f954098",
+        "rev": "c4c8fdbea6307e9a819033241e5ade32a6592ba1",
         "type": "github"
       },
       "original": {
