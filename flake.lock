@@ -19,11 +19,11 @@
     "catppuccin-theme": {
       "flake": false,
       "locked": {
-        "lastModified": 1786257754,
-        "narHash": "sha256-EVTNyE0tkPAAgp55sHjxEGtY25sSqSs9nmI4liPJxm4=",
+        "lastModified": 1797696414,
+        "narHash": "sha256-IpfbQkdmALYZpWmQtH1yTx8wcHMUZ2yDSXlUQDh8Xlw=",
         "owner": "catppuccin",
         "repo": "nvim",
-        "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+        "rev": "df22a7035ee14966a4d3ed0af104d302d3c73a30",
         "type": "github"
       },
       "original": {
@@ -243,11 +243,11 @@
     "nvim-treesitter": {
       "flake": false,
       "locked": {
-        "lastModified": 1797613752,
-        "narHash": "sha256-cVy75HrdLZ7huWT6lbuw560fc585966E8Yrg5g8FPQc=",
+        "lastModified": 1797691670,
+        "narHash": "sha256-cOdvVuyOYckiH2i5RSUoeqJ0bCTCsO/Wj6ErGy4JBsg=",
         "owner": "nvim-treesitter",
         "repo": "nvim-treesitter",
-        "rev": "f06404ea8171441169e7007c9d2729942e864db3",
+        "rev": "ac130d8d0b6bbcd7e1bb77c350790739557b224b",
         "type": "github"
       },
       "original": {
