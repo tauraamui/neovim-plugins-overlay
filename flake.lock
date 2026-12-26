@@ -211,11 +211,11 @@
     "nvim-lspconfig": {
       "flake": false,
       "locked": {
-        "lastModified": 1798117623,
-        "narHash": "sha256-+kzkuHpIZrQx6TyVGKk73V27YgySmhkwPSQQSM+3dis=",
+        "lastModified": 1798218907,
+        "narHash": "sha256-lUcqm7vxZIFFESgMHaLe1RGhE8opQCi186xEpzjxl0Y=",
         "owner": "neovim",
         "repo": "nvim-lspconfig",
-        "rev": "7a253809d86cb404ca0d9047882fef8f5254350e",
+        "rev": "f8af3741eff36b4034edcf7f624e461ce3e0d055",
         "type": "github"
       },
       "original": {
@@ -338,11 +338,11 @@
     "smart-splits": {
       "flake": false,
       "locked": {
-        "lastModified": 1797610566,
-        "narHash": "sha256-3Dh7pW1AKqOXDzWDxhLuv0MrLjvBT59SZ0PGsGFPUSA=",
+        "lastModified": 1798215496,
+        "narHash": "sha256-Pzys5VHdxgzL+j+Z+L+EKpHaA2P8D9mvmrQskgXT4jk=",
         "owner": "mrjones2014",
         "repo": "smart-splits.nvim",
-        "rev": "3dac2b045fa6c7decd9ce0403df58eeb99397be0",
+        "rev": "f619cc883a24da346cfb4a2cbed0f734991db5df",
         "type": "github"
       },
       "original": {
