@@ -211,11 +211,11 @@
     "nvim-lspconfig": {
       "flake": false,
       "locked": {
-        "lastModified": 1798399672,
-        "narHash": "sha256-zhDg0ILteToOllzS9sJ5oE2ItBcdRoB+VhmTD8Og+BQ=",
+        "lastModified": 1798501068,
+        "narHash": "sha256-sVwxr2YkYf8LwA7IfIdZfeLjSzyKucrCjO8k4Mb6t5w=",
         "owner": "neovim",
         "repo": "nvim-lspconfig",
-        "rev": "d74c816c4917a3b752adb68b24f82c3900088705",
+        "rev": "57a0b8f0d20062ba0f8bf821f02eec96c99461d9",
         "type": "github"
       },
       "original": {
@@ -227,11 +227,11 @@
     "nvim-tree": {
       "flake": false,
       "locked": {
-        "lastModified": 1798346701,
-        "narHash": "sha256-aqdS3gHyrkKSibvYwDNWTUcjGa9Et2SB0g6ExUr5BQ0=",
+        "lastModified": 1798507029,
+        "narHash": "sha256-pzpLTpVQUro4kn9AIZQJfRlMIdQkhcvypHOW/5qmAO4=",
         "owner": "nvim-tree",
         "repo": "nvim-tree.lua",
-        "rev": "db38ab66edea53ca56d85e462b661d889973d607",
+        "rev": "12d3a7d657a188177cba6009ce9537401b75c1c6",
         "type": "github"
       },
       "original": {
@@ -243,11 +243,11 @@
     "nvim-treesitter": {
       "flake": false,
       "locked": {
-        "lastModified": 1798276646,
-        "narHash": "sha256-C7GtG+dsrYH6t0KHJAdFkj1jdsBF+ukpHkz97U85p+c=",
+        "lastModified": 1798498720,
+        "narHash": "sha256-/EQd+vHmokmmFJGTPp0x3yPlD7pnWyLLtFqjFAbOMfY=",
         "owner": "nvim-treesitter",
         "repo": "nvim-treesitter",
-        "rev": "8ba77e79d8d734ac2184bfee0aaff397d3eb7f49",
+        "rev": "33948e31a38c921755a24f0b9edfdce29d257482",
         "type": "github"
       },
       "original": {
@@ -259,11 +259,11 @@
     "nvim-web-devicons": {
       "flake": false,
       "locked": {
-        "lastModified": 1798428672,
-        "narHash": "sha256-ZWYWlFIjTJDrbb7Y5MAGqSpfdyOw9ozlJ94MZ5HSUKQ=",
+        "lastModified": 1798505896,
+        "narHash": "sha256-By7NEmmhoHQwFdvKqqC2oSc90PKl4Bk8lRh69+3TP8U=",
         "owner": "nvim-tree",
         "repo": "nvim-web-devicons",
-        "rev": "9282c64ef8d17ff3df065933ba8a0e53600e3024",
+        "rev": "1058ecdb7f3b6395dd464b02581ee0e4b1ff44d9",
         "type": "github"
       },
       "original": {
